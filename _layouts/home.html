@@ -26,14 +26,18 @@
         <a href="{{ l.url | relative_url }}">{{ l.label }}</a>
         {%- endif -%}{%- endfor -%}
       </nav>
-      {%- if site.status and site.status != "" %}
-      <p class="status"><span class="dot" aria-hidden="true"></span><span>{{ site.status | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></p>
-      {%- endif %}
     </div>
   </header>
 
+
   <section class="bio">
     {{ content }}
+    {%- if site.status and site.status != "" %}
+    <aside class="status">
+      <span class="status-label"><span class="dot" aria-hidden="true"></span>{{ site.status_label | default: "Open to opportunities" }}</span>
+      <span class="status-text">{{ site.status | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    </aside>
+    {%- endif %}
   </section>
 
   {%- unless page.hide_sections %}

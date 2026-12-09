@@ -7,12 +7,16 @@ tagline: "PhD student · Language Technologies Institute, CMU"
 description: "Neemesh Yadav: NLP researcher working on LLM reasoning, Theory of Mind, and content moderation."
 url: "https://stealth-py.github.io"
 photo: /images/profile.jpg
-status: "Open to **summer 2027 research internships**, so feel free to reach out!"
+
+# Highlighted box between your header and bio. Markdown works.
+# Set `status` to "" to hide the box.
+status_label: "Open to opportunities"
+status: "Looking for **summer 2027 research internships**, so feel free to [reach out](mailto:neemeshy@andrew.cmu.edu)!"
 
 # Links shown under your name. Delete a line to hide it, add one to show it.
 links:
   - label: Email
-    url: "neemeshy@andrew.cmu.edu"
+    url: "mailto:neemeshy@andrew.cmu.edu"
   - label: CV
     url: /files/Neemesh_CV.pdf
   - label: Google Scholar

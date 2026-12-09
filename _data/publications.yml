@@ -3,44 +3,72 @@
 #     Any key under `links` becomes a small button (paper, arxiv, code, slides, ...).
 #     Leave `authors` empty to hide that line.
 
+- title: "DialToM: A Theory of Mind Benchmark for Forecasting State-Driven Dialogue Trajectories"
+  authors: "Neemesh Yadav, Palakorn Achananuparp, Jing Jiang, Ee-Peng Lim"
+  venue: EMNLP 2026
+  year: 2026
+  links:
+    aclanth: https://aclanthology.org/2026.emnlp-main.1779/
+
+- title: "Effects of Theory of Mind and Prosocial Beliefs on Steering Human-Aligned Behaviors of LLMs in Ultimatum Games"
+  authors: "Neemesh Yadav, Yihuai Lan, Shan Dong, Mai Hieu Hien, Palakorn Achananuparp, Jing Jiang, Ee-Peng Lim"
+  venue: AACL 2026
+  year: 2026
+  links:
+    aclanth: https://aclanthology.org/2026.aacl-long.148/
+
+- title: "MHSafeEval: Role-Aware Interaction-Level Evaluation of Mental Health Safety in Large Language Models"
+  authors: "Suhyun Lee, Palakorn Achananuparp, Neemesh Yadav, Ee-Peng Lim, Yang Deng"
+  venue: ACL 2026
+  year: 2026
+  links:
+    aclanth: https://aclanthology.org/2026.findings-acl.1382/
+
 - title: "Revealing Hidden Mechanisms of Cross-Country Content Moderation with Natural Language Processing"
-  authors: ""   # TODO: add author list
-  venue: ACL 2025
+  authors: "Neemesh Yadav, Jiarui Liu, Francesco Ortu, Roya Ensafi, Zhijing Jin, Rada Mihalcea"
+  venue: ACL Findings 2025
   year: 2025
   links:
-    arxiv: https://arxiv.org/abs/2503.05280
+    aclanth: https://aclanthology.org/2025.findings-acl.1153/
 
 - title: "Inference-Time Selective Debiasing to Enhance Fairness in Text Classification Models"
-  authors: ""   # TODO: add author list
-  venue: NAACL 2025
+  authors: "Gleb Kuzmin, Neemesh Yadav, Ivan Smirnov, Timothy Baldwin, Artem Shelmanov"
+  venue: NAACL 2025 Short
   year: 2025
   links:
-    paper: https://aclanthology.org/2025.naacl-short.9/
+    aclanth: https://aclanthology.org/2025.naacl-short.9/
 
 - title: "QUENCH: Measuring the gap between Indic and Non-Indic Contextual General Reasoning in LLMs"
-  authors: ""   # TODO: add author list
+  authors: "Mohammad Aflah Khan*, Neemesh Yadav*, Sarah Masud, Md. Shad Akhtar"   # TODO: add author list
   venue: COLING 2025
   year: 2025
   links:
-    paper: https://aclanthology.org/2025.coling-main.303/
+    aclanth: https://aclanthology.org/2025.coling-main.303/
 
 - title: "Tox-BART: Leveraging Toxicity Attributes for Explanation Generation of Implicit Hate Speech"
-  authors: ""   # TODO: add author list
+  authors: "Neemesh Yadav, Sarah Masud, Vikram Goyal, Md Shad Akhtar, Tanmoy Chakraborty"
   venue: Findings of ACL 2024
   year: 2024
   links:
-    paper: https://aclanthology.org/2024.findings-acl.831/
+    aclanth: https://aclanthology.org/2024.findings-acl.831/
+
+- title: "The Duality of Hope: A Critical Examination of Controversial Annotations in HopeEDI"
+  authors: "Mohammad Aflah Khan*, Neemesh Yadav*, Diksha Sethi*, Raghav Sahni*"
+  venue: ICLR 2024 Tiny Papers
+  year: 2024
+  links:
+    paper: https://openreview.net/forum?id=r6QZ8YKSBd
 
 - title: "Beyond Negativity: Re-Analysis and Follow-Up Experiments on Hope Speech Detection"
-  authors: "Neemesh Yadav, Mohammad Aflah Khan, Diksha Sethi, Raghav Sahni"
+  authors: "Neemesh Yadav*, Mohammad Aflah Khan*, Diksha Sethi*, Raghav Sahni*"
   venue: ICLR 2023 Tiny Papers
   year: 2023
   links:
-    arxiv: https://arxiv.org/abs/2306.01742
+    paper: https://arxiv.org/abs/2306.01742
 
 - title: "The Art of Embedding Fusion: Optimizing Hate Speech Detection"
-  authors: "Mohammad Aflah Khan, Neemesh Yadav, Mohit Jain, Sanyam Goyal"
+  authors: "Mohammad Aflah Khan*, Neemesh Yadav*, Mohit Jain*, Sanyam Goyal*"
   venue: ICLR 2023 Tiny Papers
   year: 2023
   links:
-    arxiv: https://arxiv.org/abs/2306.14939
+    paper: https://arxiv.org/abs/2306.14939
