@@ -1,11 +1,13 @@
 # ✏️  News: newest first. Add a new item at the TOP.
 #     `text` is Markdown, so [links](https://...) work.
+#     Add `highlight: true` to make an item stand out.
 
 - date: September 2026
   text: Our works on theory-of-mind in LLMs were accepted to **EMNLP 2026** and **AACL 2026** respectively!
 
 - date: August 2026
   text: Started my journey as a **PhD student at LTI CMU**!
+  highlight: true
 
 - date: May 2026
   text: Our work on mental health safety in LLMs was accepted to **ACL 2026** in San Diego, USA!

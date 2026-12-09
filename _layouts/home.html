@@ -47,7 +47,7 @@
     <h2>News</h2>
     <ul class="news">
       {%- for n in news limit: site.news_visible %}
-      <li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+      <li{% if n.highlight %} class="highlight"{% endif %}><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
       {%- endfor %}
     </ul>
     {%- if news.size > site.news_visible %}
@@ -55,7 +55,7 @@
       <summary>Older news</summary>
       <ul class="news">
         {%- for n in news offset: site.news_visible %}
-        <li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+        <li{% if n.highlight %} class="highlight"{% endif %}><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
         {%- endfor %}
       </ul>
     </details>
@@ -68,27 +68,34 @@
   <section>
     <h2>Publications</h2>
     {%- assign me = '<strong>' | append: site.name | append: '</strong>' %}
-    {%- assign current_year = nil %}
-    {%- for p in pubs %}
-      {%- if p.year != current_year %}
-        {%- unless forloop.first %}</ul>{% endunless %}
-        <h3 class="year">{{ p.year }}</h3>
-        <ul class="pubs">
-        {%- assign current_year = p.year %}
+    {%- assign years = pubs | map: "year" | uniq %}
+    {%- assign n_open = site.pubs_open_years | default: 2 %}
+    {%- for y in years %}
+      {%- if forloop.index0 == n_open %}
+    <details class="older-pubs">
+      <summary>Earlier publications</summary>
       {%- endif %}
-      <li>
-        <div class="ptitle">{{ p.title }}</div>
-        {%- if p.authors and p.authors != "" %}
-        <div class="authors">{{ p.authors | replace: site.name, me }}</div>
-        {%- endif %}
-        <div class="meta">
-          <span class="venue">{{ p.venue }}</span>
-          {%- for link in p.links %}
-          <a class="tag" href="{{ link[1] }}">{{ link[0] }}</a>
-          {%- endfor %}
-        </div>
-      </li>
-      {%- if forloop.last %}</ul>{% endif %}
+      <h3 class="year">{{ y }}</h3>
+      <ul class="pubs">
+        {%- assign group = pubs | where: "year", y %}
+        {%- for p in group %}
+        <li>
+          <div class="ptitle">{{ p.title }}</div>
+          {%- if p.authors and p.authors != "" %}
+          <div class="authors">{{ p.authors | replace: site.name, me }}</div>
+          {%- endif %}
+          <div class="meta">
+            <span class="venue">{{ p.venue }}</span>
+            {%- for link in p.links %}
+            <a class="tag" href="{{ link[1] }}">{{ link[0] }}</a>
+            {%- endfor %}
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- if forloop.last and forloop.length > n_open %}
+    </details>
+      {%- endif %}
     {%- endfor %}
   </section>
   {%- endif %}
