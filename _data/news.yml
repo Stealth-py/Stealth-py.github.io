@@ -1,21 +1,38 @@
 # ✏️  News: newest first. Add a new item at the TOP.
 #     `text` is Markdown, so [links](https://...) work.
 
+- date: September 2026
+  text: Our works on theory-of-mind in LLMs were accepted to **EMNLP 2026** and **AACL 2026** respectively!
+
+- date: August 2026
+  text: Started my journey as a **PhD student at LTI CMU**!
+
+- date: May 2026
+  text: Our work on mental health safety in LLMs was accepted to **ACL 2026** in San Diego, USA!
+
 - date: May 2025
   text: Our work on the transparency of cross-country content moderation was accepted to **ACL 2025** in Vienna, Austria!
+
 - date: Jan 2025
   text: Our work on inference-time debiasing, with researchers at MBZUAI, was accepted to **NAACL 2025** in Albuquerque, New Mexico!
+
 - date: Jan 2025
   text: Started as a Research Engineer at SMU, working on Theory-of-Mind reasoning for agents.
+
 - date: Nov 2024
   text: My final undergraduate work on benchmarking reasoning in LLMs (QUENCH) was accepted to **COLING 2025** in Abu Dhabi, UAE!
+
 - date: Aug 2024
   text: Presented my undergraduate thesis on explaining implicit hate speech (Tox-BART) at **Findings of ACL 2024** in Bangkok, my first in-person conference!
+
 - date: Feb 2024
   text: Attended Google Research Week 2024 in Bangalore, India.
+
 - date: May 2023
   text: Started my undergraduate research internship at [MBZUAI](https://mbzuai.ac.ae/).
+
 - date: Dec 2022
   text: Volunteered for [ICON 2022](https://lcs2.in/ICON-2022/).
+
 - date: May 2022
   text: Started my journey as an undergraduate researcher at [LCS2](https://lcs2.in/)!
