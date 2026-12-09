@@ -2,12 +2,9 @@
 layout: home
 ---
 
-<!-- ✏️  Your bio. Plain Markdown. -->
 
-Hi! I'm Neemesh. I'm a PhD student at the [Language Technologies Institute](https://www.lti.cs.cmu.edu/) at Carnegie Mellon University.
-My research looks at how large language models reason about other minds and about society: improving the Theory-of-Mind reasoning of LLM agents, and making content moderation and censorship in LLMs more transparent.
+Hi! I'm Neemesh. I'm a PhD student at the [Language Technologies Institute](https://lti.cmu.edu/people/students/yadav-neemesh.html) at Carnegie Mellon University, advised by Dr. Mona Diab. My current research focuses on uncertainty estimation of agents, causal reasoning, testing failure modes of LLMs and social reasoning.
 
-Before CMU, I was a Research Engineer at [Singapore Management University](https://www.smu.edu.sg/) with Prof. Lim Ee-Peng, working on Theory-of-Mind reasoning for agents in counseling and game environments, and I collaborated remotely with Prof. Zhijing Jin on content moderation and censorship in LLMs.
-I received my B.Tech from [IIIT Delhi](https://iiitd.ac.in/) in 2024, where I was an undergraduate researcher at the [LCS2](https://lcs2.in/) lab, and I spent Summer 2023 as a research intern at [MBZUAI](https://mbzuai.ac.ae/) with Prof. Preslav Nakov in their first Undergraduate Research Internship Program.
+Previously, I've worked on projects aimed at Social reasoning (Theory-of-Mind reasoning), AI Safety, and applications of NLP for social good.
 
-Outside research, I play League of Legends and soulslike games (Elden Ring, Dark Souls) and watch anime (love JJBA, and Steins;Gate!).
+Outside research, I play League of Legends and soulslike games (Elden Ring, Dark Souls), and watch anime (love JJBA, and Steins;Gate!).
