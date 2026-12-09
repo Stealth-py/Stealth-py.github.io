@@ -1,0 +1,46 @@
+# ✏️  Publications: newest first. Copy a block and edit it to add a paper.
+#     Your name is bolded automatically wherever it appears in `authors`.
+#     Any key under `links` becomes a small button (paper, arxiv, code, slides, ...).
+#     Leave `authors` empty to hide that line.
+
+- title: "Revealing Hidden Mechanisms of Cross-Country Content Moderation with Natural Language Processing"
+  authors: ""   # TODO: add author list
+  venue: ACL 2025
+  year: 2025
+  links:
+    arxiv: https://arxiv.org/abs/2503.05280
+
+- title: "Inference-Time Selective Debiasing to Enhance Fairness in Text Classification Models"
+  authors: ""   # TODO: add author list
+  venue: NAACL 2025
+  year: 2025
+  links:
+    paper: https://aclanthology.org/2025.naacl-short.9/
+
+- title: "QUENCH: Measuring the gap between Indic and Non-Indic Contextual General Reasoning in LLMs"
+  authors: ""   # TODO: add author list
+  venue: COLING 2025
+  year: 2025
+  links:
+    paper: https://aclanthology.org/2025.coling-main.303/
+
+- title: "Tox-BART: Leveraging Toxicity Attributes for Explanation Generation of Implicit Hate Speech"
+  authors: ""   # TODO: add author list
+  venue: Findings of ACL 2024
+  year: 2024
+  links:
+    paper: https://aclanthology.org/2024.findings-acl.831/
+
+- title: "Beyond Negativity: Re-Analysis and Follow-Up Experiments on Hope Speech Detection"
+  authors: "Neemesh Yadav, Mohammad Aflah Khan, Diksha Sethi, Raghav Sahni"
+  venue: ICLR 2023 Tiny Papers
+  year: 2023
+  links:
+    arxiv: https://arxiv.org/abs/2306.01742
+
+- title: "The Art of Embedding Fusion: Optimizing Hate Speech Detection"
+  authors: "Mohammad Aflah Khan, Neemesh Yadav, Mohit Jain, Sanyam Goyal"
+  venue: ICLR 2023 Tiny Papers
+  year: 2023
+  links:
+    arxiv: https://arxiv.org/abs/2306.14939

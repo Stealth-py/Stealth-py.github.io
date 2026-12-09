@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:image" content="{{ site.photo | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<main class="wrap">
+
+  <header class="intro">
+    <img class="photo" src="{{ site.photo | relative_url }}" alt="Photo of {{ site.name }}" width="140" height="140">
+    <div>
+      <h1>{{ site.name }}</h1>
+      <p class="tagline">{{ site.tagline }}</p>
+      <nav class="links">
+        {%- for l in site.links -%}{%- if l.url != "" -%}
+        <a href="{{ l.url | relative_url }}">{{ l.label }}</a>
+        {%- endif -%}{%- endfor -%}
+      </nav>
+    </div>
+  </header>
+
+  <section class="bio">
+    {{ content }}
+  </section>
+
+  {%- unless page.hide_sections %}
+  {%- assign news = site.data.news %}
+  {%- if news.size > 0 %}
+  <section>
+    <h2>News</h2>
+    <ul class="news">
+      {%- for n in news limit: site.news_visible %}
+      <li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- if news.size > site.news_visible %}
+    <details>
+      <summary>Older news</summary>
+      <ul class="news">
+        {%- for n in news offset: site.news_visible %}
+        <li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+        {%- endfor %}
+      </ul>
+    </details>
+    {%- endif %}
+  </section>
+  {%- endif %}
+
+  {%- assign pubs = site.data.publications %}
+  {%- if pubs.size > 0 %}
+  <section>
+    <h2>Publications</h2>
+    {%- assign me = '<strong>' | append: site.name | append: '</strong>' %}
+    {%- assign current_year = nil %}
+    {%- for p in pubs %}
+      {%- if p.year != current_year %}
+        {%- unless forloop.first %}</ul>{% endunless %}
+        <h3 class="year">{{ p.year }}</h3>
+        <ul class="pubs">
+        {%- assign current_year = p.year %}
+      {%- endif %}
+      <li>
+        <div class="ptitle">{{ p.title }}</div>
+        {%- if p.authors and p.authors != "" %}
+        <div class="authors">{{ p.authors | replace: site.name, me }}</div>
+        {%- endif %}
+        <div class="meta">
+          <span class="venue">{{ p.venue }}</span>
+          {%- for link in p.links %}
+          <a class="tag" href="{{ link[1] }}">{{ link[0] }}</a>
+          {%- endfor %}
+        </div>
+      </li>
+      {%- if forloop.last %}</ul>{% endif %}
+    {%- endfor %}
+  </section>
+  {%- endif %}
+  {%- endunless %}
+
+  <footer>
+    © {{ site.time | date: '%Y' }} {{ site.name }} · Last updated {{ site.time | date: '%B %Y' }}
+  </footer>
+</main>
+</body>
+</html>
