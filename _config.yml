@@ -4,7 +4,7 @@
 name: "Neemesh Yadav"
 title: "Neemesh Yadav"
 tagline: "PhD student · Language Technologies Institute, CMU"
-description: "Neemesh Yadav: NLP researcher working on LLM reasoning, Theory of Mind, and content moderation."
+description: "Neemesh Yadav: LTI CMU PhD working on causal reasoning, and AI safety."
 url: "https://stealth-py.github.io"
 photo: /images/profile.jpg
 
@@ -27,7 +27,7 @@ links:
     url: "https://x.com/stealth_py"
 
 # How many news items to show before the "Older news" toggle.
-news_visible: 6
+news_visible: 5
 
 # How many years of publications to show before the "Earlier publications" toggle.
 pubs_open_years: 2
