@@ -26,6 +26,9 @@
         <a href="{{ l.url | relative_url }}">{{ l.label }}</a>
         {%- endif -%}{%- endfor -%}
       </nav>
+      {%- if site.status and site.status != "" %}
+      <p class="status"><span class="dot" aria-hidden="true"></span><span>{{ site.status | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></p>
+      {%- endif %}
     </div>
   </header>
 
